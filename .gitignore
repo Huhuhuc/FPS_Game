@@ -1,0 +1,22 @@
+# Unreal Engine generated output
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE and local machine files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.opensdf
+*.sdf
+*.tmp
+
+# Per-user Unreal Editor state
+*.userprefs
+*.umap_bak
+*.uasset_bak
